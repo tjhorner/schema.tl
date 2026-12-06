@@ -42,3 +42,7 @@ There's a [GitHub Action](https://github.com/tjhorner/schema.tl/blob/master/.git
 Anyone in the community can add documentation to constructors or methods. To do so, click the "Help document this method" button, make your changes, and submit a pull request. Simple as that!
 
 ![](https://i.imgur.com/9vcRYxy.png)
+
+## Related tools
+
+- [Telegram MTProto Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html) — an interactive Telegram Client API reference with browser-based MTProto calls and downloadable OpenAPI JSON in 15 languages.
